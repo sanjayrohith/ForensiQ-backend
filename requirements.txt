@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+pillow
+opencv-python
+pdfplumber
+pymupdf
+sentence-transformers
+spacy
+scikit-image
+numpy
